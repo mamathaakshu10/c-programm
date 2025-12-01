@@ -2,7 +2,6 @@
 Matrix Multiplication
 
 #include <stdio.h>
-
 int main() {
     int m, n;
     printf("Enter the values of m,n:\n");
